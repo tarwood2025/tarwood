@@ -23,7 +23,7 @@
         <h3 class="font-semibold text-lg mb-1.5">Контакты</h3>
         <ul class="space-y-1 text-sm sm:text-base">
           <li>📞 +7 (495) 661-66-86</li>
-          <li>✉️ info@тарвуд.рф</li>
+          <li>✉️ dallidecor@yandex.ru</li>
           <li>
             📍 Москва, Волгоградский <br />
             пр-т, д. 32, корп. 25, офис 14
